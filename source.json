@@ -1,0 +1,40 @@
+{
+  "name": "Lumen 个人更新源",
+  "identifier": "app.lumen.sidestore.source",
+  "subtitle": "Lumen iOS 官方局域网无损双向相册同步",
+  "description": "Lumen iOS 自动构建分发源，支持 SideStore / AltStore 一键更新。",
+  "iconURL": "https://raw.githubusercontent.com/chuaishoushou/lumen-releases/main/icon.png",
+  "tintColor": "#0071E3",
+  "apps": [
+    {
+      "name": "Lumen",
+      "bundleIdentifier": "app.lumen.sync",
+      "developerName": "chuaishoushou",
+      "subtitle": "Mac / 台式机局域网无损双向相册同步",
+      "localizedDescription": "零占本机空间流式浏览电脑全量照片与视频，支持局域网高速双向同步、苹果「照片」收藏同步与逻辑回收站保护。",
+      "iconURL": "https://raw.githubusercontent.com/chuaishoushou/lumen-releases/main/icon.png",
+      "tintColor": "#0071E3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "4",
+          "date": "2026-12-26T02:20:25+08:00",
+          "localizedDescription": "加固苹果照片双向收藏同步、iOS 大批量分批写入与防假成功保护。",
+          "downloadURL": "https://github.com/chuaishoushou/lumen-releases/releases/download/v2.2.0-b4/LumenSync.ipa",
+          "size": 3166521,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "用于浏览本机相册，并在同一局域网下自动与 Mac 上的 Lumen 双向同步原图、视频、收藏和逻辑删除状态（删除始终先进入回收站/最近删除，30 天可恢复）。",
+          "NSPhotoLibraryAddUsageDescription": "用于将 Mac 图库中的原图和视频保存到 iPhone 系统「照片」。",
+          "NSLocalNetworkUsageDescription": "用于在局域网内自动发现并高速连接你 Mac 上的 Lumen 同步服务（无需 iCloud）。"
+        }
+      }
+    }
+  ],
+  "news": []
+}
